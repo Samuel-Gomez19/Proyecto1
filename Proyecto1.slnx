@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Proyecto1.API/Proyecto1.API.csproj" />
+    <Project Path="src/Proyecto1.Application/Proyecto1.Application.csproj" />
+    <Project Path="src/Proyecto1.DataAccess/Proyecto1.DataAccess.csproj" />
+    <Project Path="src/Proyecto1.Domain/Proyecto1.Domain.csproj" />
+    <Project Path="src/TuProyecto.Domain/TuProyecto.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Proyecto1.API.Tests/Proyecto1.API.Tests.csproj" />
+    <Project Path="tests/Proyecto1.Application.Tests/Proyecto1.Application.Tests.csproj" />
+    <Project Path="tests/Proyecto1.DataAccess.Tests/Proyecto1.DataAccess.Tests.csproj" />
+  </Folder>
+</Solution>
